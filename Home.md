@@ -10,7 +10,7 @@ The Simple Message (!SimpleMessage) protocol defines the message structure betwe
 
  1. The protocol is not intended to encapsulate version information. It is up to individual developers to ensure that code developed for communicating platforms does not have any version conflicts (this includes message type identifiers).
 
-=== Message Structure ===
+1.1 ### Message Structure
 
  * PREFIX (not considered part of the message)
   * int LENGTH (HEADER + DATA) in bytes
