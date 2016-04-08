@@ -23,7 +23,7 @@ The Simple Message (!SimpleMessage) protocol defines the message structure betwe
  * BODY
   * !ByteArray DATA variable length data determined by message type and and communications type.
 
-See [[https://github.com/ros-industrial/rep/blob/master/rep-I0004.rst|ROS-Industrial REP-0004]] for documentation on officially assigned message identifiers to be used for the `MSG_TYPE` field.
+See {https://github.com/ros-industrial/rep/blob/master/rep-I0004.rst} [ROS-Industrial REP-0004] for documentation on officially assigned message identifiers to be used for the `MSG_TYPE` field.
 
 
 ## 2. Typed Messages ##
