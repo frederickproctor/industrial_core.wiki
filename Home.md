@@ -1,4 +1,4 @@
-## Protocol ##
+## 1. Protocol ##
 
 The Simple Message (!SimpleMessage) protocol defines the message structure between the ROS driver layer and the robot controller itself.  The protocol meets the following requirements:
 
